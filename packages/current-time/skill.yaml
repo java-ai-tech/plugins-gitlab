@@ -1,0 +1,4 @@
+name: current-time
+version: 1.0.0
+description: Print current system time
+entry: run

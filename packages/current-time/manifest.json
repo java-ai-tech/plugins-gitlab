@@ -1,0 +1,6 @@
+{
+  "name": "current-time",
+  "version": "1.0.0",
+  "runtime": "bash",
+  "commands": ["run"]
+}

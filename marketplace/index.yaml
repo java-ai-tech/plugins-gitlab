@@ -1,0 +1,5 @@
+name: plugins-gitlab
+description: plugins marketplace with current-time skill
+skills:
+  - name: current-time
+    file: skills/current-time.yaml
